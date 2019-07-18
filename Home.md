@@ -6,16 +6,17 @@ This will start the node with the configuration file `config/config.yaml` as par
 If you want to start both the camera node for Raspberry Pi cameras and the aruco_analyzer node then use `roslaunch aruco_analyer launch_aruco_analyzer_stack_pi.launch`.
 
 # Configuration Options
+The software can detect both single markers and boards. **It will only detect what you tell it to!**
 
 The file `config/config.yaml` has various configuration options which will be explained here:
 * `cameras`:
 names of the cameras which topics will be subscribed to
 * `marker_config`:
-specifies the single markers, optional
+specifies the single markers to be detected, optional
   * `dictionary`: the dictionary to be used
   * `marker_length`: the edge length of a marker
 * `board_config`:
-specifies the boards, optional
+specifies the boards to be detected, optional
   * `type`: the type of board, can be `grid` or `cube`
   * other parameters can be seen in the example config.yaml
 * `space_fixed_ids`:
