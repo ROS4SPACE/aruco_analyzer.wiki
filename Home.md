@@ -19,6 +19,7 @@ specifies the single markers to be detected, optional
 specifies the boards to be detected, optional
   * `type`: the type of board, can be `grid` or `cube`
   * other parameters can be seen in the example config.yaml
+  * also see: [Aruco Marker Definitions](Aruco-Marker-Definitions)
 * `space_fixed_ids`:
 IDs of marker which are considered space_fixed
 * `average_estimations`:
