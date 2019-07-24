@@ -33,7 +33,8 @@ the maximum number of images which are queued for detection
 * `number_of_workers`:
 the number of detection worker
 * `print_in_image`:
-set to `True` when estimations should be drawn in the image, for debugging
+set to `True` when estimations should be drawn in the image, for debugging.
+High IDs may not be visible in image because they are drawn out of frame.
 * `draw_detected_image`:
 set to `True` when detected markers should be drawn
 * `draw_axis`:
