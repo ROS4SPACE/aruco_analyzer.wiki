@@ -1,7 +1,15 @@
+# Dependencies
+
+* opencv-contrib-python
+* pyquaternion
+
 # How to use
 
 Simply execute `roslaunch aruco_analyzer aruco_analyzer_node.launch`.
 This will start the node with the configuration file `config/config.yaml` as parameter.
+
+You will also have to create a launchfile for your camera.
+You can look at the provided examples for guidance.
 
 If you want to start both the camera node for Raspberry Pi cameras and the aruco_analyzer node then use `roslaunch aruco_analyer launch_aruco_analyzer_stack_pi.launch`.
 
